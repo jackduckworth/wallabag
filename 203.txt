@@ -1,0 +1,79 @@
+
+
+====================================================================================================
+
+Chess: Javokhir Sindarov victorious in Geneva while Magnus Carlsen shines in London | Javokhir Sindarov | The Guardian
+
+====================================================================================================
+
+Javokhir Sindarov, the Uzbek challenger, edged his way to the world crown on Thursday as the
+21-year-old, who celebrated his birthday with a queen sacrifice in Tuesday's 12th game, reached a
+winning 7.5‑5.5 total in the $2.5m Salesforce Fide match in Geneva. Sindarov's mating finish would
+have been 33…Qe2+! 34 Bxe2 Rxe2+ 35 Kb1 Bf5+ 36 Ka1 Bd2! 37 Kb2 Bxc3+! 38 Ka3 (38 Kxc3 Rc2 mate)
+Bb4+ 39 Ka4 Bd7 mate. Thursday's game 13, an Alapin Sicilian, was drawn by perpetual check in 69
+moves.
+
+Throughout the series, Sindarov appeared to rein in his attacking instincts and use his positional
+and strategic skills to consolidate the two-point advantage which he established early in the match
+in game five, where Gukesh blundered in a drawn ending, and game six, the most impressive of the
+match, which Sindarov won in vintage tactical style.
+
+Sindarov's final two-point margin meant that he actually lost rating points; and did not challenge
+for Magnus Carlsen's world No 1 spot at 2804 nor for Nos 2 and 3, where the US's Hikaru Nakamura and
+Fabiano Caruana remain bracketed at 2792.
+
+[Chess 4054]
+The current expectation is that Sindarov intends to prove himself among the highest rank of world
+champions by his performances in major international tournaments. That was the impression given by
+his coach in an interview after this year's Candidates tournament in Cyprus.
+
+The first such test will be at the "chess Wimbledon" at Tata Steel Wijk aan Zee, Netherlands in
+January, where the opposition to the new world champion will be led by Sindarov's compatriot
+Nodirbek Abdusattorov, Germany's Vincent Keymer, France's Alireza Firouzja and Anish Giri from the
+host nation, and may also include Gukesh. Clear first prize in such company would give Sindarov's
+reputation an instant boost.
+
+A decade ago, Carlsen also clinched his world title match on his 26th birthday against Russia's
+Sergey Karjakin in New York with a queen sacrifice.
+
+The XTX Markets Super Rapid, 10 games of 15 minutes per game plus a 10 seconds per move increment
+spread over two days, attracted a record 785 hopefuls last weekend, looking for pairings and
+giantkilling exploits against Carlsen or the host of other GMs and IMs.
+
+Carlsen won his first five games, but was not entirely convincing in some of them. A 1770-rated lead
+data scientist at British Airways in his early 40s, Donald Stanton, was paired with the No 1 in
+round one and put up a spirited fight before blundering two pieces with the inevitable conclusion.
+
+In round three, Carlsen had his first serious test, against 12-year-old candidate master Dildarav
+Lishoy Gengis Paratazham, who ranks third in his age group in England behind only IMs Supratit
+Banerjee and Bodhana Sivanandan, and won the under-18 section of the 2026 UK Chess Challenge,
+Britain's largest junior competition, as an under-12.
+
+It looked an interesting pairing and did not disappoint. Paratazham proved well versed in the Black
+Lion Defence, a sophisticated blend of the Pirc and Philidor where White has more space but Black
+can defend in depth. The game was an excellent advertisement for the Black Lion against stronger
+players, as the Stockfish computer showed 0.0 for 35 moves until Paratazham weakened in time
+pressure and allowed Carlsen's king to infiltrate the defences. It was a typical Carlsen grind,
+where the clock plays an essential part.
+
+In rounds four and five, Carlsen won fluctuating games against the Polish IM Maciej Czopor and the
+Israeli GM Ilya Smirin where his opponents missed chances, then halved with the Australian GM Temur
+Kuybokarov. His round seven win against Andy Woodward finished abruptly when the US's best teenager
+blundered a knight, while in round eight Carlsen had the worse of a 67-move draw with England's
+Marcus Harvey, which ended with king and knight against king.
+
+In the 10th and last round, Carlsen beat Hans Niemann in a delicate and precise pawn endgame. Final
+scores were Carlsen, Nihal Sarin (India), and Maxime Vachier-Lagrave (France), all 9/10; Giri and
+Saleh Salem (UAE) 8.5, then 20 players, including England's David Howell, Ameet Ghasi and Harvey, on
+8. Harvey was the star, having had the better of his draw with Carlsen. There were no playoffs or
+tie-breaks, and the trio who tied for first did not meet in any individual games, so the £10,000
+first prize and other top awards were shared.
+
+The success of the Super Rapid shows that ordinary players and talented juniors value the
+opportunity to compete alongside the greats, with a chance of being paired against one of them,
+while needing only a limited time commitment. Having said that, it was the generous prize fund and
+the presence of Carlsen which sparked the remarkable quality and quantity of the entry.
+
+4054: 1…Qc4+! 2 Bxc4 Rxh2 and Black mates by 3…Rh1. The trap is 1…Rxh2?? when White wins by 2
+Qxf8+! Kxf8 (2…Kh7 3 Qxg7 mate) 3 Re8 mate. Black needs to divert the white bishop from control of
+e8.
